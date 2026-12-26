@@ -357,8 +357,8 @@ DT31-DT32 = {duration_asc = 100, duration_desc = 100, dwell_time_asc = 28, dwell
 DT32-DT33 = {duration_asc = 100, duration_desc = 100, dwell_time_asc = 45, dwell_time_desc = 28}
 DT33-DT34 = {duration_asc = 160, duration_desc = 160, dwell_time_asc = 28, dwell_time_desc = 28}
 DT34-DT35 = {duration_asc = 75, duration_desc = 75, dwell_time_asc = 28, dwell_time_desc = 45}
-DT35-DT36 = {duration_asc = 70, duration_desc = 70, dwell_time_asc = 45, dwell_time_desc = 28}
-DT36-DT37 = {duration_asc = 95, duration_desc = 95, dwell_time_asc = 28, dwell_time_desc = 60}
+DT35-DT36 = {duration_asc = 75, duration_desc = 75, dwell_time_asc = 45, dwell_time_desc = 28}
+DT36-DT37 = {duration_asc = 105, duration_desc = 105, dwell_time_asc = 28, dwell_time_desc = 60}
 EW1-EW2 = {duration_asc = 150, duration_desc = 150, dwell_time_asc = 60, dwell_time_desc = 45}
 EW2-EW3 = {duration_asc = 105, duration_desc = 105, dwell_time_asc = 45, dwell_time_desc = 28}
 EW3-EW4 = {duration_asc = 150, duration_desc = 150, dwell_time_asc = 28, dwell_time_desc = 45}
@@ -531,8 +531,8 @@ TE25-TE26 = {duration_asc = 100, duration_desc = 100, dwell_time_asc = 28, dwell
 TE26-TE27 = {duration_asc = 95, duration_desc = 95, dwell_time_asc = 28, dwell_time_desc = 28}
 TE27-TE28 = {duration_asc = 125, duration_desc = 125, dwell_time_asc = 28, dwell_time_desc = 28}
 TE28-TE29 = {duration_asc = 125, duration_desc = 125, dwell_time_asc = 28, dwell_time_desc = 28}
-TE29-TE30 = {duration_asc = 90, duration_desc = 90, dwell_time_asc = 28, dwell_time_desc = 28}
-TE30-TE31 = {duration_asc = 95, duration_desc = 95, dwell_time_asc = 28, dwell_time_desc = 60}
+TE29-TE30 = {duration_asc = 75, duration_desc = 75, dwell_time_asc = 28, dwell_time_desc = 28}
+TE30-TE31 = {duration_asc = 80, duration_desc = 80, dwell_time_asc = 28, dwell_time_desc = 60}
 
 [transfers]
 BP1-JS1 = {duration = 420}
@@ -566,7 +566,7 @@ DT19-NE4 = {duration = 420}
 DT26-CC10 = {duration = 360}
 DT32-EW2 = {duration = 720}
 DT35-CG1 = {duration = 480}
-DT37-TE31 = {duration = 540}
+DT37-TE31 = {duration = 360}
 EW2-DT32 = {duration = 720}
 EW4-CG = {duration = 420}
 EW8-CC9 = {duration = 480}
@@ -620,7 +620,7 @@ TE17-EW16 = {duration = 480}
 TE17-NE3 = {duration = 480}
 TE20-CC33 = {duration = 600}
 TE20-NS27 = {duration = 600}
-TE31-DT37 = {duration = 540}
+TE31-DT37 = {duration = 360}
 
 [conditional_transfers]
 bahar_east.bahar_west = 360

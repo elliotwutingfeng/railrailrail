@@ -143,8 +143,8 @@ class TrainSegmentsMeta(type):
         ("DT32-DT33", ("duration", 100)),
         ("DT33-DT34", ("duration", 160)),
         ("DT34-DT35", ("duration", 75)),
-        ("DT35-DT36", ("duration", 70)),  # future
-        ("DT36-DT37", ("duration", 95)),  # future
+        ("DT35-DT36", ("duration", 75)),
+        ("DT36-DT37", ("duration", 105)),
         ("EW1-EW2", ("duration", 150)),
         ("EW2-EW3", ("duration", 105)),
         ("EW3-EW4", ("duration", 150)),
@@ -330,8 +330,8 @@ class TrainSegmentsMeta(type):
         ("TE26-TE27", ("duration", 95)),
         ("TE27-TE28", ("duration", 125)),
         ("TE28-TE29", ("duration", 125)),
-        ("TE29-TE30", ("duration", 90)),  # future
-        ("TE30-TE31", ("duration", 95)),  # future
+        ("TE29-TE30", ("duration", 75)),
+        ("TE30-TE31", ("duration", 80)),
         ("TE31-TE32", ("duration", 290)),  # future
         ("TE32-TE33", ("duration", 185)),  # future
         ("TE33-TE34", ("duration", 250)),  # future

@@ -69,7 +69,7 @@ class TransfersMeta(type):
         ("Serangoon", 480),
         ("Stadium", 360),  # Interchange for ccl_e
         ("Stevens", 420),
-        ("Sungei Bedok", 540),
+        ("Sungei Bedok", 360),
         ("Sungei Kadut", 480),
         ("Tampines", 720),
         ("Tanah Merah", 420),
