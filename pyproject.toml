@@ -33,7 +33,7 @@ dev = [
     "pytest-xdist==3.8.0",
     "pre-commit==4.7.0",
     "pyrefly==1.4.1",
-    "types-shapely==2.1.0.20261030",
+    "types-shapely==2.2.0.20261224",
 ]
 
 [build-system]
