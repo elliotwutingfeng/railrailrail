@@ -4,8 +4,8 @@ This document describes the config file formats used by railrailrail. By default
 
 There are 2 types of config files:
 
-1) A single station coordinates file (CSV)
-2) A network config file for each stage (TOML)
+1. A single station coordinates file (CSV)
+2. A network config file for each stage (TOML)
 
 ## Station Coordinates
 

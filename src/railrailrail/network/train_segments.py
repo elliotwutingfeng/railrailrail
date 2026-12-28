@@ -29,7 +29,7 @@ class TrainSegmentsMeta(type):
     central interchange stations ("STC"/"PTC") of the Sengkang/Punggol LRT lines.
     """
 
-    __train_segments: tuple = (
+    __train_segments: tuple[tuple[str, tuple[str, int]], ...] = (
         ("BP1-BP2", ("duration", 85)),
         ("BP2-BP3", ("duration", 50)),
         ("BP3-BP4", ("duration", 60)),
@@ -361,7 +361,11 @@ class TrainSegmentsMeta(type):
             )  # Raises ValueError if invalid.
 
             # Check for duplicate segments
-            pair = tuple(sorted([station_code_1, station_code_2]))
+            pair = (
+                (station_code_1, station_code_2)
+                if station_code_1 <= station_code_2
+                else (station_code_2, station_code_1)
+            )
             if pair in pairs:
                 raise AttributeError(
                     f"Duplicate segment not allowed: {segment}"
