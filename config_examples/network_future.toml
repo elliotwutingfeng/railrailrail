@@ -71,6 +71,10 @@ CR16 = "Maju"
 CR17 = "Clementi"
 CR18 = "West Coast"
 CR19 = "Jurong Lake District"
+CR20 = "Jalan Terusan"
+CR21 = "Jurong Pier"
+CR22 = "Gul Way"
+CR23 = "Gul Circle"
 DE1 = "Yew Tee Village"
 DE2 = "Sungei Kadut"
 DT1 = "Bukit Panjang"
@@ -361,7 +365,11 @@ CR14-CR15 = {duration_asc = 180, duration_desc = 180, dwell_time_asc = 28, dwell
 CR15-CR16 = {duration_asc = 120, duration_desc = 120, dwell_time_asc = 45, dwell_time_desc = 28}
 CR16-CR17 = {duration_asc = 240, duration_desc = 240, dwell_time_asc = 28, dwell_time_desc = 45}
 CR17-CR18 = {duration_asc = 120, duration_desc = 120, dwell_time_asc = 45, dwell_time_desc = 28}
-CR18-CR19 = {duration_asc = 300, duration_desc = 300, dwell_time_asc = 28, dwell_time_desc = 60}
+CR18-CR19 = {duration_asc = 300, duration_desc = 300, dwell_time_asc = 28, dwell_time_desc = 28}
+CR19-CR20 = {duration_asc = 180, duration_desc = 180, dwell_time_asc = 28, dwell_time_desc = 28}
+CR20-CR21 = {duration_asc = 210, duration_desc = 210, dwell_time_asc = 28, dwell_time_desc = 45}
+CR21-CR22 = {duration_asc = 360, duration_desc = 360, dwell_time_asc = 45, dwell_time_desc = 28}
+CR22-CR23 = {duration_asc = 180, duration_desc = 180, dwell_time_asc = 28, dwell_time_desc = 60}
 DE1-DE2 = {duration_asc = 120, duration_desc = 120, dwell_time_asc = 28, dwell_time_desc = 60}
 DE1-DT1 = {duration_asc = 120, duration_desc = 120, dwell_time_asc = 28, dwell_time_desc = 45}
 DT1-DT2 = {duration_asc = 85, duration_desc = 85, dwell_time_asc = 45, dwell_time_desc = 28}
@@ -442,8 +450,8 @@ EW25-EW26 = {duration_asc = 110, duration_desc = 110, dwell_time_asc = 28, dwell
 EW26-EW27 = {duration_asc = 145, duration_desc = 145, dwell_time_asc = 28, dwell_time_desc = 45}
 EW27-EW28 = {duration_asc = 80, duration_desc = 80, dwell_time_asc = 45, dwell_time_desc = 28}
 EW28-EW29 = {duration_asc = 170, duration_desc = 170, dwell_time_asc = 28, dwell_time_desc = 28}
-EW29-EW30 = {duration_asc = 150, duration_desc = 150, dwell_time_asc = 28, dwell_time_desc = 28}
-EW30-EW31 = {duration_asc = 125, duration_desc = 125, dwell_time_asc = 28, dwell_time_desc = 28}
+EW29-EW30 = {duration_asc = 150, duration_desc = 150, dwell_time_asc = 28, dwell_time_desc = 45}
+EW30-EW31 = {duration_asc = 125, duration_desc = 125, dwell_time_asc = 45, dwell_time_desc = 28}
 EW31-EW32 = {duration_asc = 95, duration_desc = 95, dwell_time_asc = 28, dwell_time_desc = 28}
 EW32-EW33 = {duration_asc = 105, duration_desc = 105, dwell_time_asc = 28, dwell_time_desc = 60}
 JE0-JE1 = {duration_asc = 100, duration_desc = 100, dwell_time_asc = 60, dwell_time_desc = 28}
@@ -465,7 +473,7 @@ JS7-JW1 = {duration_asc = 75, duration_desc = 75, edge_type = "bahar_west", dwel
 JS8-JS9 = {duration_asc = 85, duration_desc = 85, dwell_time_asc = 45, dwell_time_desc = 28}
 JS9-JS10 = {duration_asc = 85, duration_desc = 85, dwell_time_asc = 28, dwell_time_desc = 28}
 JS10-JS11 = {duration_asc = 85, duration_desc = 85, dwell_time_asc = 28, dwell_time_desc = 28}
-JS11-JS12 = {duration_asc = 75, duration_desc = 75, dwell_time_asc = 28, dwell_time_desc = 28}
+JS11-JS12 = {duration_asc = 75, duration_desc = 75, dwell_time_asc = 28, dwell_time_desc = 45}
 JW1-JW2 = {duration_asc = 85, duration_desc = 85, dwell_time_asc = 28, dwell_time_desc = 28}
 JW2-JW3 = {duration_asc = 80, duration_desc = 80, dwell_time_asc = 28, dwell_time_desc = 28}
 JW3-JW4 = {duration_asc = 90, duration_desc = 90, dwell_time_asc = 28, dwell_time_desc = 28}
@@ -630,6 +638,8 @@ CR11-NS16 = {duration = 600}
 CR13-TE7 = {duration = 540}
 CR15-DT6 = {duration = 540}
 CR17-EW23 = {duration = 480}
+CR21-JS12 = {duration = 720}
+CR23-EW30 = {duration = 720}
 DE2-NS6 = {duration = 480}
 DT1-BP6 = {duration = 600}
 DT6-CR15 = {duration = 540}
@@ -660,6 +670,7 @@ EW23-CR17 = {duration = 480}
 EW24-JE5 = {duration = 420}
 EW24-NS1 = {duration = 420}
 EW27-JS8 = {duration = 600}
+EW30-CR23 = {duration = 720}
 JE0-JS3 = {duration = 360}
 JE5-EW24 = {duration = 420}
 JE5-NS1 = {duration = 420}
@@ -667,6 +678,7 @@ JS1-BP1 = {duration = 420}
 JS1-NS4 = {duration = 420}
 JS3-JE0 = {duration = 360}
 JS8-EW27 = {duration = 600}
+JS12-CR21 = {duration = 720}
 NE1-CC29 = {duration = 420}
 NE3-EW16 = {duration = 480}
 NE3-TE17 = {duration = 480}

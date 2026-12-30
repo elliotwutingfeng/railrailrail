@@ -641,8 +641,7 @@ class StageMeta(type):
             ),
             "jrl_js2a": (
                 (
-                    SingaporeStation("JS2A", "Forest Hill"),
-                    # Unknown official name
+                    SingaporeStation("JS2A", "Forest Hill"),  # Unknown official name
                 ),
                 "Forest Hill",
                 "31 December 2035",  # TBC
@@ -655,6 +654,16 @@ class StageMeta(type):
                 ),
                 "Downtown Line 2 Extension",
                 "31 December 2035",  # TBC
+            ),
+            "crl_3": (
+                (
+                    SingaporeStation("CR20", "Jalan Terusan"),  # Unknown official name
+                    SingaporeStation("CR21", "Jurong Pier"),
+                    SingaporeStation("CR22", "Gul Way"),  # Unknown official name
+                    SingaporeStation("CR23", "Gul Circle"),
+                ),
+                "Cross Island Line 3",
+                "31 December 2039",  # TBC
             ),
             "tel_e": (
                 (

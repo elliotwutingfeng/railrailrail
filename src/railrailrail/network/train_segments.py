@@ -106,6 +106,10 @@ class TrainSegmentsMeta(type):
         ("CR16-CR17", ("duration", 240)),  # future
         ("CR17-CR18", ("duration", 120)),  # future
         ("CR18-CR19", ("duration", 300)),  # future
+        ("CR19-CR20", ("duration", 180)),  # future
+        ("CR20-CR21", ("duration", 210)),  # future
+        ("CR21-CR22", ("duration", 360)),  # future
+        ("CR22-CR23", ("duration", 180)),  # future
         ("DE1-DT1", ("duration", 120)),  # future
         ("DE1-DE2", ("duration", 120)),  # future
         ("DT1-DT2", ("duration", 85)),

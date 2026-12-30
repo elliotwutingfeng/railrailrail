@@ -24,16 +24,6 @@
 
 These stages are tentative and subject to detailed planning.
 
-### CRL Phase 3
-
-<https://www.straitstimes.com/singapore/possible-interchanges-in-king-albert-park-clementi-jurong-pier-gul-circle-for-cross-island>
-
-- CR20
-- CR21/JS12 Jurong Pier
-- CR22
-- CR23
-- CR24/EW30 Gul Circle
-
 ### Thomson-East Coast Line Extension (TELe)
 
 <https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/3/news-releases/expanding_our_rail_network_and_strengthening_rail_reliability.html>
